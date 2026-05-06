@@ -1,0 +1,13 @@
+.env
+.venv/
+__pycache__/
+*.py[cod]
+
+.streamlit/secrets.toml
+
+streamlit.log
+streamlit.err.log
+streamlit.pid
+
+.DS_Store
+Thumbs.db
